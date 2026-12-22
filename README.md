@@ -29,6 +29,7 @@ Publish the website in the given URL.
 
 ## PROGRAM:
 
+```
 <header class="site-header">
     <h1 class="logo">Bella Cucina</h1>
     <nav>
@@ -92,6 +93,7 @@ Publish the website in the given URL.
 <footer class="site-footer">
     <p>&copy; 2026 Bella Cucina. All rights reserved.</p>
 </footer>
+```
 
 ## OUTPUT:
 
